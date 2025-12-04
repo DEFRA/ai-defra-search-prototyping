@@ -1,8 +1,8 @@
-# cdp-python-backend-template
+# ai-defra-search-prototyping
 
 This is work-in-progress. See [To Do List](./TODO.md)
 
-- [cdp-python-backend-template](#cdp-python-backend-template)
+- [ai-defra-search-prototyping](#ai-defra-search-prototyping)
   - [Requirements](#requirements)
     - [Python](#python)
     - [Linting and Formatting](#linting-and-formatting)
